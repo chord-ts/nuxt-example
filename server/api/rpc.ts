@@ -1,7 +1,6 @@
 import { eventHandler, readBody } from 'h3';
 import { Composer, toRPC } from '@chord-ts/rpc'
 
-
 class Say {
   hello(name: string): string {
     return `Hello, ${name}!`;

@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { ref, onMounted } from 'vue';
 import { client } from '@chord-ts/rpc/client';
-import type { Client } from '#build/types/server/rpc';
+import type { Client } from '../server/api/rpc';
 
 const rpc = client<Client>({ endpoint: '/api/rpc' });
 
